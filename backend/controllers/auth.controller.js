@@ -18,6 +18,7 @@ exports.register = async(req,res) =>{
 
         return res.status(201).json({message: "User registered",token: generateToken(user._id)});
     } catch (error) {
+        console.error("Register error:", error.message);
         return res.status(500).json({message: error.message});
     }
 }
@@ -34,6 +35,7 @@ exports.login =async(req,res) =>{
 
         return res.status(200).json({message: "User logged in", token: generateToken(user._id)});
     } catch (error) {
+        console.error("Login error:", error.message);
         return res.status(500).json({message: error.message});
     }
 }

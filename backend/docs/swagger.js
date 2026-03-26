@@ -1,7 +1,7 @@
 const swaggerJsdoc = require("swagger-jsdoc");
 
 // Use environment variable or fallback to localhost
-const SERVER_URL = process.env.SERVER_URL || "http://localhost:5000";
+const SERVER_URL = process.env.SERVER_URL || "https://backend-gamma-one-45.vercel.app/api";
 
 const options = {
   definition: {
